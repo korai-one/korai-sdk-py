@@ -1,3 +1,5 @@
+> **Archived.** This SDK is no longer maintained. The Korai API follows the OpenAI format: use any OpenAI client with `https://api.korai.one/v1`. See the [documentation](https://korai.one/en/openkorai/docs).
+
 # korai (Korai Platform SDK for Python)
 
 Async-native Python SDK for the Korai Platform. Build verticales
